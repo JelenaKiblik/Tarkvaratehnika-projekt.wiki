@@ -7,11 +7,12 @@ Projekti eesmärk on luua süsteem, kus saab hoida retseptid, liidasa neid ja ku
 **Iteratsioonid**
 
 Iteratsioon 1 
-* 
+* Andmebaas
+* kasutajaliidesed
 
 Iteratsioon 2
 * Sisselogimine
 
-Kasutaja saab:
 
 Iteratsioon 3
+* kommentaarid
