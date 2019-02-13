@@ -1,4 +1,4 @@
-# Üldised eeltingimused rakenduse kasutamiseks 
+### Üldised eeltingimused rakenduse kasutamiseks 
 
 Peab olema töötav internetiga ühendatud arvuti/tablet/nutitelefon
 
