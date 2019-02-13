@@ -1,9 +1,12 @@
 ### Üldised eeltingimused rakenduse kasutamiseks 
 
-Peab olema töötav internetiga ühendatud arvuti/tablet/nutitelefon
+Eeltingimused:
+* Peab olema töötav internetiga ühendatud arvuti/tablet/nutitelefon
+
+Kasutajateekond:
+* Kasutaja teeb lahti veebileht
 
 "As a <role>, I want <goal/desire>"
-
 
 Kasutajana soovin ma liisada uued retseptid
 
