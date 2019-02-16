@@ -5,8 +5,11 @@ Eeltingimused:
 
 Kasutajateekond:
 * Kasutaja teeb lahti veebileht
+* Kasutaja loogib sisse
+* Kasutaja avab oma profiil
+* Kasutaja liisab uus retsept
 
-"As a <role>, I want <goal/desire>"
+### "As a <role>, I want <goal/desire>"
 
 Kasutajana soovin ma liisada uued retseptid
 
