@@ -4,25 +4,25 @@ Eeltingimused:
 * Peab olema töötav internetiga ühendatud arvuti/tablet/nutitelefon
 
 Kasutajateekond:
-* Kasutaja teeb lahti veebileht
-* Kasutaja loogib sisse
-* Kasutaja avab oma profiil
-* Kasutaja liisab uus retsept
+* Kasutaja teeb lahti veebilehe
+* Kasutaja logib sisse
+* Kasutaja avab oma profiili
+* Kasutaja liisab uue retsepti
 
 ### "As a <role>, I want <goal/desire>"
 
-Kasutajana soovin ma liisada uued retseptid
+Kasutajana soovin ma lisada uusi retsepte
 
-Kasutajana soovin ma kustutada oma retseptid
+Kasutajana soovin ma kustutada oma retsepte
 
-Kasutajana soovin otsida retsept nimetuse järgi
+Kasutajana soovin otsida retsepte nimetuse järgi
 
-Kasutajana soovin otsida retsept koostisosade järgi
+Kasutajana soovin otsida retsepte koostisosade järgi
 
-Kasutajana soovin liisada kommentaare
+Kasutajana soovin lisada kommentaare
 
-Kasutajana soovin muuta oma kommentaar (30 min jooksul)
+Kasutajana soovin muuta oma kommentaari (30 min jooksul)
 
-Administraatorina soovin ma kustutada ebakorektsed retseptid
+Administraatorina soovin ma kustutada ebakorrektsed retseptid
 
-Administraatorina soovin ma kustutada ebakorektsed kommentaarid
+Administraatorina soovin ma kustutada ebakorrektsed kommentaarid
