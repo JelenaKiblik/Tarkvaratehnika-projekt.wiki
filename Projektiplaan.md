@@ -6,7 +6,7 @@ Kasutatav stack Spring Boot + Vue.js.
 Agiilseks arenduseks kasutame GitHub Projects.
 Prooviks teha responsive web design lähenemisega.
 Suhtlus facebooki kaudu, ideaalis kohtumised iga nädal esmaspäeviti või teisipäeviti.
-Alguses kasutame lokaalset andmebaasi, hiljem läheks üle postgreSQL või näiteks Amazon AWS peale
+Alguses kasutame sisseehitatud(embedded) andmebaasi, hiljem läheks üle välise andmebaasi nagu näiteks postgreSQL või näiteks Amazon AWS peale
 
 <h3>Iteratsioonid</h3>
 <ol>
