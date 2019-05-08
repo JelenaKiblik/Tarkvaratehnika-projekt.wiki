@@ -11,7 +11,13 @@ Probleemid:
 * klikiti foodbooki logo peale, et saada home lehele
 * ilmselt tekitas segadust, et on olemas Log in ja My account nupud, sest neid vajutati palju 
 
-statistika:
+statistika hotjarist:
 * 8 brauseri külastajat
 * 3 mobiili külastajat
 * ~ 40 klikki tehtud
+
+tagasiside hotjarist:
+* 'jass' + love emoji
+* 'yay' + love emoji
+* 'does not support mobile' + meh emoji
+* meh emoji
