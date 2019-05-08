@@ -14,4 +14,4 @@ Probleemid:
 statistika:
 * 8 brauseri külastajat
 * 3 mobiili külastajat
-~ 40 klikki tehtud
+* ~ 40 klikki tehtud
